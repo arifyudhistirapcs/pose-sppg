@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import {
   Users, ChefHat, Truck, ClipboardCheck, PieChart, ShoppingBag,
   Package, ChevronDown, CheckCircle2, FileText, LayoutDashboard,
-  ShieldCheck, Building2, X, Info, Zap, Link2, ListChecks
+  ShieldCheck, Building2, X, Info, Zap, Link2, ListChecks, Sparkles
 } from 'lucide-react';
 
 import logo from './assets/logo.svg';
@@ -101,6 +101,18 @@ const App = () => {
       ],
       connections: 'Memastikan siklus wadah makan (asset) kembali ke SPPG.',
       mvpFocus: 'Bukti fisik serah terima dan monitoring aset wadah makan.'
+    },
+    'Kebersihan': {
+      needs: [
+        'Jadwal Pembersihan Area Dapur (Sebelum & Sesudah Memasak)',
+        'Ceklist Sanitasi Peralatan Dapur (Sterilisasi, Cuci)',
+        'Monitoring Kebersihan Area Packing & Penyimpanan',
+        'Pencatatan Penggunaan Bahan Kebersihan (Sabun, Disinfektan, Sarung Tangan)',
+        'Laporan Inspeksi Kebersihan Berkala (HACCP)',
+        'Koordinasi Pengangkutan Sampah & Limbah Dapur'
+      ],
+      connections: 'Mendukung standar kebersihan yang diawasi oleh Ahli Gizi dan Kepala SPPG.',
+      mvpFocus: 'Menjamin sanitasi dan hygiene area pengolahan makanan sesuai standar BPOM/BGN.'
     }
   };
 
@@ -108,7 +120,7 @@ const App = () => {
     { level: 1, title: 'Strategic', role: 'Kepala Yayasan', icon: <Building2 />, color: 'bg-rose-700', text: 'text-rose-50', border: 'border-rose-200', desc: 'Monitor dana & gizi nasional.' },
     { level: 2, title: 'Managerial', role: 'Kepala SPPG', icon: <ShieldCheck />, color: 'bg-red-600', text: 'text-red-50', border: 'border-red-200', desc: 'Approval & Operasional SPPG.' },
     { level: 3, title: 'Specialist', roles: [{ name: 'Akuntan', icon: <FileText /> }, { name: 'Ahli Gizi', icon: <PieChart /> }], color: 'bg-orange-500', text: 'text-orange-50', border: 'border-orange-200', desc: 'Admin keuangan & nutrisi.' },
-    { level: 4, title: 'Operational', roles: [{ name: 'Persiapan', icon: <ShoppingBag /> }, { name: 'Chef', icon: <ChefHat /> }, { name: 'Packing', icon: <Package /> }, { name: 'Driver', icon: <Truck /> }, { name: 'Asisten Lapangan', icon: <Users /> }], color: 'bg-amber-500', text: 'text-amber-50', border: 'border-amber-200', desc: 'Pelaksana harian di lapangan.' }
+    { level: 4, title: 'Operational', roles: [{ name: 'Persiapan', icon: <ShoppingBag /> }, { name: 'Chef', icon: <ChefHat /> }, { name: 'Packing', icon: <Package /> }, { name: 'Driver', icon: <Truck /> }, { name: 'Asisten Lapangan', icon: <Users /> }, { name: 'Kebersihan', icon: <Sparkles /> }], color: 'bg-amber-500', text: 'text-amber-50', border: 'border-amber-200', desc: 'Pelaksana harian di lapangan.' }
   ];
 
   return (
